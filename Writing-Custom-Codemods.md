@@ -1,1 +1,1 @@
-TODO
+The `codemodder` framework provides a means for writing custom codemods.
